@@ -92,7 +92,7 @@ export default function Home() {
           <a href="#menu" className="hero-link">Find your next favourite <span>↓</span></a>
           <div className="hero-note"><span className="note-star">✳</span><span>HAND-CRAFTED<br/>WITH INTENTION</span></div>
         </div>
-        <div className="hero-art" role="img" aria-label="Illustration of a fresh cocktail with citrus and herbs"><div className="sun-disc"/><div className="art-caption">THE HOUSE<br/>POUR <b>№ 01</b></div><div className="cocktail-glass"><div className="glass-top"><span className="ice ice-one"/><span className="ice ice-two"/><span className="lime"/></div><div className="glass-stem"/><div className="glass-foot"/></div><div className="herb herb-one">✳</div><div className="herb herb-two">✧</div><div className="art-tag">SLOW DOWN.<br/>SIP SOMETHING GOOD.</div><div className="art-orbit orbit-one"/><div className="art-orbit orbit-two"/></div>
+        <div className="hero-art"><img className="hero-photo" src="/hero-cocktail.jpg" alt="Amber cocktail with fresh herbs and a citrus garnish on a warm wooden bar"/><div className="photo-shade"/><div className="photo-topline"><span className="photo-mark">J<span>·</span>R</span><span>THE HOUSE POUR <b>№ 01</b></span></div><div className="photo-caption"><span className="caption-star">✳</span><div><strong>A LITTLE BIT OF GOLD.</strong><small>CITRUS · SPICE · SPIRIT</small></div><span className="caption-arrow">↗</span></div><span className="photo-frame-corner corner-tl"/><span className="photo-frame-corner corner-br"/></div>
       </section>
 
       <section className="menu-section" id="menu"><div className="shell">
